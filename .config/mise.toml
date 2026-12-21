@@ -15,7 +15,7 @@ dprint = "0.56.0"                # markdown + json formatting
 jq = "1.8.1"                     # reads the agent hook's JSON payload
 lychee = "0.24.2"                # link checking (pre-push: network-bound)
 committed = "1.1.11"             # conventional commit messages
-aspire = "13.5.4"                # aspire run; matches the Aspire packages
+aspire = "13.6.5"                # aspire run; matches the Aspire packages
 "aqua:rest-sh/restish" = "2.3.0" # `mise run call`: the API as commands, from openapi.json
 
 [settings]
